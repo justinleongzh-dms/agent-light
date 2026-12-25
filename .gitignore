@@ -1,0 +1,9 @@
+# The built app (anyone can build it from light.swift)
+AgentLight
+
+# Live status files
+sessions/
+state
+
+# macOS
+.DS_Store

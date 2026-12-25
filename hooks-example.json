@@ -1,22 +1,22 @@
 {
   "hooks": {
     "UserPromptSubmit": [
-      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py prompt" }] }
+      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py prompt || true" }] }
     ],
     "PreToolUse": [
-      { "matcher": "*", "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py tool" }] }
+      { "matcher": "*", "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py tool || true" }] }
     ],
     "PostToolUse": [
-      { "matcher": "*", "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py tool-done" }] }
+      { "matcher": "*", "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py tool-done || true" }] }
     ],
     "Notification": [
-      { "matcher": "permission_prompt", "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py needs-you" }] }
+      { "matcher": "permission_prompt", "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py needs-you || true" }] }
     ],
     "Stop": [
-      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py stop" }] }
+      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py stop || true" }] }
     ],
     "SessionEnd": [
-      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py end" }] }
+      { "hooks": [{ "type": "command", "command": "/usr/bin/python3 -I ~/.claude/agent-light/hook.py end || true" }] }
     ]
   }
 }
